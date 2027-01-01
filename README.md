@@ -1,13 +1,13 @@
 <a href="https://neor1on.github.io/"><img src="assets/avatar.svg" width="150" align="right" alt="Illustrated portrait of Tadi Gasaneo"></a>
 
-# Hi, I'm Tadi Gasaneo
+### Hi, I'm Tadi Gasaneo
 
 Student at Universidad Nacional del Sur, Argentina.<br>
 I build video games and interactive web apps.
 
 [Portfolio](https://neor1on.github.io/) &nbsp;·&nbsp; [World Cube Association](https://www.worldcubeassociation.org/persons/2017GASA01)<br clear="right">
 
-### Projects
+#### Projects
 
 <table>
   <tr>
@@ -32,7 +32,9 @@ I build video games and interactive web apps.
   </tr>
 </table>
 
-### Technologies
+#### Skills
+
+I know the basics of these technologies, and I'm still learning.
 
 <p>
   <img src="assets/tech/java.svg" width="48" alt="Java" title="Java">
