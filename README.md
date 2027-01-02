@@ -3,7 +3,6 @@
 ### Hi, I'm Tadi Gasaneo
 
 Student at Universidad Nacional del Sur, Argentina.<br>
-I build video games and interactive web apps.
 
 [Portfolio](https://neor1on.github.io/) &nbsp;·&nbsp; [World Cube Association](https://www.worldcubeassociation.org/persons/2017GASA01)<br clear="right">
 
